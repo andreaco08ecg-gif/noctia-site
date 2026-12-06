@@ -2,9 +2,7 @@
 
 Site vitrine statique en français, sans dépendance de compilation. Pour le prévisualiser, lancez `python3 -m http.server 8000` depuis la racine, puis ouvrez `http://localhost:8000/`.
 
-## Préparer la mise en ligne
-
-Complétez la page [Mentions légales](mentions-legales.html) avec les informations vérifiées de l’éditeur et retirez l’encart de brouillon. Renseignez également les modalités de traitement des données de rendez-vous par NoctIA, notamment le contact d’exercice des droits. Limitez les coordonnées publiées à celles qui sont nécessaires. Le [guide de Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/vosdroits/F37351) détaille les mentions selon le statut.
+Les informations sur l’éditeur et l’hébergeur figurent dans les [mentions légales](mentions-legales.html).
 
 ## GitHub Pages et domaine
 
